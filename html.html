@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML - ePortfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8f9fa;
+        }
+
+        nav {
+            background: var(--primary-color) !important;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: var(--secondary-color) !important;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--secondary-color) !important;
+        }
+
+        .page-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 60px 20px;
+            margin-bottom: 40px;
+        }
+
+        .page-header h1 {
+            font-weight: 800;
+            font-size: 2.5rem;
+        }
+
+        .section {
+            margin: 40px 0;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--secondary-color);
+            padding-left: 20px;
+        }
+
+        .section h3 {
+            color: var(--secondary-color);
+            font-weight: 600;
+            margin-top: 20px;
+        }
+
+        .theory-box {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .example-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 2px dashed var(--secondary-color);
+        }
+
+        .code-block {
+            background: #282c34;
+            color: #abb2bf;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+
+        .code-block pre {
+            margin: 0;
+            color: #61dafb;
+        }
+
+        .demo-output {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .form-demo {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .semantic-example {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+
+        footer {
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">💼 FullStack Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>🏗️ HyperText Markup Language (HTML)</h1>
+            <p class="lead">The foundation of all web pages</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Definition -->
+        <div class="section">
+            <h2>What is HTML?</h2>
+            <div class="theory-box">
+                <p><strong>HTML (HyperText Markup Language)</strong> is the standard markup language used to create web pages. It provides the structure and content of web applications by using a system of tags and elements that tell browsers how to display text, images, links, forms, and other multimedia.</p>
+                <p>HTML is not a programming language—it's a markup language that uses tags to define elements. When combined with CSS for styling and JavaScript for interactivity, HTML forms the backbone of all websites.</p>
+            </div>
+        </div>
+
+        <!-- HTML Basics -->
+        <div class="section">
+            <h2>HTML Structure Basics</h2>
+            <h3>The HTML Document Structure</h3>
+            <p>Every HTML document has a standard structure:</p>
+
+            <div class="code-block">
+                <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Page content goes here --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+            </div>
+
+            <div class="example-box">
+                <h5>Explanation:</h5>
+                <ul>
+                    <li><strong>&lt;!DOCTYPE html&gt;:</strong> Declares this is an HTML5 document</li>
+                    <li><strong>&lt;html&gt;:</strong> Root element containing the entire document</li>
+                    <li><strong>&lt;head&gt;:</strong> Contains metadata, title, and links to stylesheets</li>
+                    <li><strong>&lt;body&gt;:</strong> Contains all visible content</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Common HTML Elements -->
+        <div class="section">
+            <h2>Common HTML Elements</h2>
+
+            <h3>Text Elements</h3>
+            <div class="code-block">
+                <pre>&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;p&gt;This is a paragraph&lt;/p&gt;
+&lt;strong&gt;Bold text&lt;/strong&gt;
+&lt;em&gt;Italic text&lt;/em&gt;
+&lt;br&gt; &lt;!-- Line break --&gt;</pre>
+            </div>
+
+            <div class="demo-output">
+                <h1>Heading 1</h1>
+                <h2>Heading 2</h2>
+                <p>This is a paragraph</p>
+                <strong>Bold text</strong><br>
+                <em>Italic text</em>
+            </div>
+
+            <h3 style="margin-top: 30px;">List Elements</h3>
+            <div class="code-block">
+                <pre>&lt;!-- Unordered List --&gt;
+&lt;ul&gt;
+    &lt;li&gt;Item 1&lt;/li&gt;
+    &lt;li&gt;Item 2&lt;/li&gt;
+    &lt;li&gt;Item 3&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;!-- Ordered List --&gt;
+&lt;ol&gt;
+    &lt;li&gt;First&lt;/li&gt;
+    &lt;li&gt;Second&lt;/li&gt;
+    &lt;li&gt;Third&lt;/li&gt;
+&lt;/ol&gt;</pre>
+            </div>
+
+            <div class="demo-output">
+                <div class="row">
+                    <div class="col-md-6">
+                        <strong>Unordered List:</strong>
+                        <ul>
+                            <li>Item 1</li>
+                            <li>Item 2</li>
+                            <li>Item 3</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <strong>Ordered List:</strong>
+                        <ol>
+                            <li>First</li>
+                            <li>Second</li>
+                            <li>Third</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 30px;">Links and Images</h3>
+            <div class="code-block">
+                <pre>&lt;!-- Hyperlinks --&gt;
+&lt;a href="https://example.com"&gt;Click here&lt;/a&gt;
+&lt;a href="page.html"&gt;Internal link&lt;/a&gt;
+
+&lt;!-- Images --&gt;
+&lt;img src="image.jpg" alt="Description of image"&gt;
+&lt;img src="photo.png" alt="Photo" width="200" height="150"&gt;</pre>
+            </div>
+
+            <div class="demo-output">
+                <a href="javascript:void(0)" class="btn btn-sm btn-primary">Click here</a>
+                <a href="javascript:void(0)" class="btn btn-sm btn-secondary">Internal link</a>
+                <br><br>
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='150'%3E%3Crect fill='%233498db' width='200' height='150'/%3E%3Ctext x='50%25' y='50%25' font-size='20' fill='white' text-anchor='middle' dy='.3em'%3ESample Image%3C/text%3E%3C/svg%3E" alt="Sample Image">
+            </div>
+        </div>
+
+        <!-- Forms -->
+        <div class="section">
+            <h2>HTML Forms</h2>
+            <p>Forms are used to collect user input. They are essential for interactive web applications.</p>
+
+            <h3>Form Elements</h3>
+            <div class="code-block">
+                <pre>&lt;form action="/submit" method="POST"&gt;
+    &lt;!-- Text Input --&gt;
+    &lt;label for="name"&gt;Name:&lt;/label&gt;
+    &lt;input type="text" id="name" name="name" required&gt;
+    
+    &lt;!-- Email Input --&gt;
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email"&gt;
+    
+    &lt;!-- Password Input --&gt;
+    &lt;label for="password"&gt;Password:&lt;/label&gt;
+    &lt;input type="password" id="password" name="password"&gt;
+    
+    &lt;!-- Textarea --&gt;
+    &lt;label for="message"&gt;Message:&lt;/label&gt;
+    &lt;textarea id="message" name="message" rows="4"&gt;&lt;/textarea&gt;
+    
+    &lt;!-- Select Dropdown --&gt;
+    &lt;label for="country"&gt;Country:&lt;/label&gt;
+    &lt;select id="country" name="country"&gt;
+        &lt;option&gt;Select...&lt;/option&gt;
+        &lt;option value="usa"&gt;USA&lt;/option&gt;
+        &lt;option value="uk"&gt;UK&lt;/option&gt;
+    &lt;/select&gt;
+    
+    &lt;!-- Checkbox --&gt;
+    &lt;input type="checkbox" id="agree" name="agree"&gt;
+    &lt;label for="agree"&gt;I agree to terms&lt;/label&gt;
+    
+    &lt;!-- Radio Button --&gt;
+    &lt;input type="radio" id="male" name="gender" value="male"&gt;
+    &lt;label for="male"&gt;Male&lt;/label&gt;
+    
+    &lt;!-- Submit Button --&gt;
+    &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</pre>
+            </div>
+
+            <h3>Live Form Example</h3>
+            <div class="form-demo">
+                <form id="demoForm" onsubmit="handleFormSubmit(event)">
+                    <div class="mb-3">
+                        <label for="demoName" class="form-label">Name:</label>
+                        <input type="text" class="form-control" id="demoName" name="name" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="demoEmail" class="form-label">Email:</label>
+                        <input type="email" class="form-control" id="demoEmail" name="email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="demoCountry" class="form-label">Country:</label>
+                        <select class="form-control" id="demoCountry" name="country">
+                            <option>Select...</option>
+                            <option value="usa">USA</option>
+                            <option value="uk">UK</option>
+                            <option value="canada">Canada</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="checkbox" id="demoAgree" name="agree">
+                        <label for="demoAgree">I agree to terms and conditions</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Submit Form</button>
+                </form>
+                <div id="formOutput" style="margin-top: 20px;"></div>
+            </div>
+        </div>
+
+        <!-- Semantic HTML -->
+        <div class="section">
+            <h2>Semantic HTML</h2>
+            <p>Semantic HTML uses meaningful tags that describe the content's meaning, not just its appearance.</p>
+
+            <h3>Semantic Tags</h3>
+            <div class="code-block">
+                <pre>&lt;header&gt;
+    &lt;nav&gt;Navigation menu&lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;h1&gt;Article Title&lt;/h1&gt;
+        &lt;p&gt;Article content...&lt;/p&gt;
+    &lt;/article&gt;
+    
+    &lt;aside&gt;
+        &lt;h3&gt;Related Links&lt;/h3&gt;
+    &lt;/aside&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;Copyright 2024&lt;/p&gt;
+&lt;/footer&gt;</pre>
+            </div>
+
+            <div class="semantic-example">
+                <p><strong>&lt;header&gt;:</strong> Introductory content or navigation</p>
+                <p><strong>&lt;nav&gt;:</strong> Navigation links</p>
+                <p><strong>&lt;main&gt;:</strong> Primary content of the page</p>
+                <p><strong>&lt;article&gt;:</strong> Independent, self-contained content</p>
+                <p><strong>&lt;section&gt;:</strong> Thematic grouping of content</p>
+                <p><strong>&lt;aside&gt;:</strong> Sidebar or supplementary content</p>
+                <p><strong>&lt;footer&gt;:</strong> Closing information or copyright</p>
+            </div>
+
+            <div class="example-box">
+                <h5>Benefits of Semantic HTML:</h5>
+                <ul>
+                    <li>Better accessibility for screen readers</li>
+                    <li>Improved SEO for search engines</li>
+                    <li>More maintainable and readable code</li>
+                    <li>Clearer document structure</li>
+                    <li>Better device compatibility</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Best Practices -->
+        <div class="section">
+            <h2>HTML Best Practices</h2>
+            <ul>
+                <li>✅ Always use semantic HTML tags when appropriate</li>
+                <li>✅ Include alt text for images for accessibility</li>
+                <li>✅ Use proper heading hierarchy (h1 → h6)</li>
+                <li>✅ Validate your HTML using W3C validator</li>
+                <li>✅ Keep code organized and properly indented</li>
+                <li>✅ Use meaningful class and id names</li>
+                <li>✅ Minimize inline styles, use external CSS</li>
+                <li>✅ Always include meta charset and viewport tags</li>
+            </ul>
+        </div>
+
+        <!-- Practical Example -->
+        <div class="section">
+            <h2>Complete HTML Page Example</h2>
+            <p>Here's a complete example of a well-structured HTML page:</p>
+
+            <div class="code-block">
+                <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My Portfolio&lt;/title&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;nav&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="#home"&gt;Home&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#contact"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+
+    &lt;main&gt;
+        &lt;section id="about"&gt;
+            &lt;h1&gt;About Me&lt;/h1&gt;
+            &lt;p&gt;I am a web developer...&lt;/p&gt;
+        &lt;/section&gt;
+
+        &lt;section id="contact"&gt;
+            &lt;h2&gt;Contact Me&lt;/h2&gt;
+            &lt;form&gt;
+                &lt;input type="email" placeholder="Your email"&gt;
+                &lt;button type="submit"&gt;Send&lt;/button&gt;
+            &lt;/form&gt;
+        &lt;/section&gt;
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;&copy; 2026 My Portfolio&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Full Stack Development ePortfolio | CET138 Assignment</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('demoName').value;
+            const email = document.getElementById('demoEmail').value;
+            const country = document.getElementById('demoCountry').value;
+            const agree = document.getElementById('demoAgree').checked;
+            
+            const output = document.getElementById('formOutput');
+            output.innerHTML = `
+                <div class="alert alert-success">
+                    <h5>Form Submitted Successfully!</h5>
+                    <p><strong>Name:</strong> ${name}</p>
+                    <p><strong>Email:</strong> ${email}</p>
+                    <p><strong>Country:</strong> ${country}</p>
+                    <p><strong>Agreed to Terms:</strong> ${agree ? 'Yes' : 'No'}</p>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>

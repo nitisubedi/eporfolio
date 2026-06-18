@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Development - ePortfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8f9fa;
+        }
+
+        nav {
+            background: var(--primary-color) !important;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: var(--secondary-color) !important;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--secondary-color) !important;
+        }
+
+        .page-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 60px 20px;
+            margin-bottom: 40px;
+        }
+
+        .page-header h1 {
+            font-weight: 800;
+            font-size: 2.5rem;
+        }
+
+        .section {
+            margin: 40px 0;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--secondary-color);
+            padding-left: 20px;
+        }
+
+        .section h3 {
+            color: var(--secondary-color);
+            font-weight: 600;
+            margin-top: 20px;
+        }
+
+        .theory-box {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .example-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 2px dashed var(--secondary-color);
+        }
+
+        .code-block {
+            background: #282c34;
+            color: #abb2bf;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+        }
+
+        .code-block pre {
+            margin: 0;
+            color: #61dafb;
+        }
+
+        .diagram {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .layer-box {
+            background: linear-gradient(135deg, var(--secondary-color), #2980b9);
+            color: white;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        footer {
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">💼 FullStack Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>📚 What is Full Stack Development?</h1>
+            <p class="lead">Understanding the complete web development ecosystem</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Definition Section -->
+        <div class="section">
+            <h2>Definition</h2>
+            <div class="theory-box">
+                <p><strong>Full Stack Development</strong> refers to the development of both the front-end and back-end portions of a web application. A full stack developer is proficient in all layers of web development, from client-side technologies to server-side technologies and databases.</p>
+            </div>
+            <p>A full stack developer can work on a project from conception to completion, handling both the user interface and the underlying logic that powers it. This involves understanding how different technologies interact and work together to create a complete web application.</p>
+        </div>
+
+        <!-- Stack Layers -->
+        <div class="section">
+            <h2>The Three Layers of Full Stack</h2>
+            <div class="diagram">
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="layer-box" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                            🎨 Frontend<br><small style="font-size: 0.8rem;">User Interface</small>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="layer-box" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                            ⚙️ Backend<br><small style="font-size: 0.8rem;">Server Logic</small>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="layer-box" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                            💾 Database<br><small style="font-size: 0.8rem;">Data Storage</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>1. Frontend (Client-Side)</h3>
+            <p>The frontend is what users interact with directly. It involves:</p>
+            <ul>
+                <li><strong>HTML:</strong> Provides the structure and content</li>
+                <li><strong>CSS:</strong> Handles styling and layout</li>
+                <li><strong>JavaScript:</strong> Adds interactivity and dynamic behavior</li>
+                <li><strong>Frameworks:</strong> React, Vue, Angular for complex applications</li>
+            </ul>
+
+            <h3>2. Backend (Server-Side)</h3>
+            <p>The backend handles business logic, data processing, and server operations:</p>
+            <ul>
+                <li><strong>Server Languages:</strong> Python, JavaScript (Node.js), Java, PHP, C#</li>
+                <li><strong>Frameworks:</strong> Django, Express.js, Spring Boot, Laravel</li>
+                <li><strong>APIs:</strong> REST or GraphQL for client-server communication</li>
+                <li><strong>Authentication:</strong> User login and security management</li>
+            </ul>
+
+            <h3>3. Database (Data Layer)</h3>
+            <p>Stores and manages application data:</p>
+            <ul>
+                <li><strong>Relational Databases:</strong> MySQL, PostgreSQL, SQL Server</li>
+                <li><strong>NoSQL Databases:</strong> MongoDB, Firebase, Cassandra</li>
+                <li><strong>Data Management:</strong> CRUD operations, data validation, indexing</li>
+            </ul>
+        </div>
+
+        <!-- Technologies Overview -->
+        <div class="section">
+            <h2>Common Full Stack Technology Combinations</h2>
+            
+            <h3>MERN Stack</h3>
+            <ul>
+                <li><strong>MongoDB:</strong> NoSQL Database</li>
+                <li><strong>Express.js:</strong> Server Framework</li>
+                <li><strong>React:</strong> Frontend Library</li>
+                <li><strong>Node.js:</strong> JavaScript Runtime</li>
+            </ul>
+
+            <h3>LAMP Stack</h3>
+            <ul>
+                <li><strong>Linux:</strong> Operating System</li>
+                <li><strong>Apache:</strong> Web Server</li>
+                <li><strong>MySQL:</strong> Database</li>
+                <li><strong>PHP:</strong> Server-side Language</li>
+            </ul>
+
+            <h3>MEAN Stack</h3>
+            <ul>
+                <li><strong>MongoDB:</strong> Database</li>
+                <li><strong>Express.js:</strong> Server Framework</li>
+                <li><strong>Angular:</strong> Frontend Framework</li>
+                <li><strong>Node.js:</strong> JavaScript Runtime</li>
+            </ul>
+        </div>
+
+        <!-- Working Example -->
+        <div class="section">
+            <h2>Working Example: E-Commerce Product Page</h2>
+            <p>Let's examine how full stack technologies work together in a real-world e-commerce scenario:</p>
+
+            <h3>Scenario: User Browsing Products</h3>
+            <div class="example-box">
+                <h5>Flow:</h5>
+                <ol>
+                    <li><strong>User Action (Frontend):</strong> User clicks on "Search Products"</li>
+                    <li><strong>JavaScript Request:</strong> Frontend sends an AJAX request to the backend</li>
+                    <li><strong>Backend Processing:</strong> Server receives request and validates it</li>
+                    <li><strong>Database Query:</strong> Backend queries the database for products</li>
+                    <li><strong>Data Return:</strong> Database returns matching products</li>
+                    <li><strong>Response Formatting:</strong> Backend formats data as JSON</li>
+                    <li><strong>Frontend Display:</strong> JavaScript receives data and updates the UI</li>
+                    <li><strong>User Sees Results:</strong> CSS styles the results, user sees product listings</li>
+                </ol>
+            </div>
+
+            <h3>Code Flow Example</h3>
+            <p><strong>1. Frontend (HTML + JavaScript):</strong></p>
+            <div class="code-block">
+                <pre>&lt;input type="text" id="searchBox" placeholder="Search products"&gt;
+&lt;button onclick="searchProducts()"&gt;Search&lt;/button&gt;
+&lt;div id="results"&gt;&lt;/div&gt;
+
+&lt;script&gt;
+function searchProducts() {
+    const query = document.getElementById('searchBox').value;
+    
+    // Frontend sends request to backend
+    fetch('/api/products/search?query=' + query)
+        .then(response =&gt; response.json())
+        .then(data =&gt; displayResults(data));
+}
+
+function displayResults(products) {
+    let html = '';
+    products.forEach(product =&gt; {
+        html += `&lt;div class="product"&gt;
+                    &lt;h4&gt;${product.name}&lt;/h4&gt;
+                    &lt;p&gt;$${product.price}&lt;/p&gt;
+                &lt;/div&gt;`;
+    });
+    document.getElementById('results').innerHTML = html;
+}
+&lt;/script&gt;</pre>
+            </div>
+
+            <p><strong>2. Backend (Node.js + Express):</strong></p>
+            <div class="code-block">
+                <pre>app.get('/api/products/search', (req, res) =&gt; {
+    const query = req.query.query;
+    
+    // Query database for products
+    db.collection('products').find({
+        name: { $regex: query, $options: 'i' }
+    }).toArray((err, products) =&gt; {
+        if (err) {
+            res.status(500).json({ error: 'Search failed' });
+        } else {
+            // Send results back to frontend
+            res.json(products);
+        }
+    });
+});</pre>
+            </div>
+
+            <p><strong>3. Database (MongoDB):</strong></p>
+            <div class="code-block">
+                <pre>// Sample data structure
+{
+    "_id": ObjectId("507f1f77bcf86cd799439011"),
+    "name": "Wireless Headphones",
+    "price": 79.99,
+    "category": "Electronics",
+    "stock": 150,
+    "description": "High-quality wireless headphones..."
+}</pre>
+            </div>
+        </div>
+
+        <!-- Key Skills -->
+        <div class="section">
+            <h2>Essential Skills for Full Stack Developers</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>🎨 Frontend Skills</h4>
+                    <ul>
+                        <li>HTML5 semantic markup</li>
+                        <li>CSS3 and responsive design</li>
+                        <li>JavaScript ES6+</li>
+                        <li>DOM manipulation</li>
+                        <li>Frontend frameworks</li>
+                        <li>Version control (Git)</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h4>⚙️ Backend Skills</h4>
+                    <ul>
+                        <li>Server-side programming</li>
+                        <li>RESTful API design</li>
+                        <li>Authentication & Security</li>
+                        <li>Database design</li>
+                        <li>Performance optimization</li>
+                        <li>Deployment & DevOps basics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Advantages -->
+        <div class="section">
+            <h2>Advantages of Full Stack Development</h2>
+            <div class="theory-box">
+                <ul>
+                    <li><strong>Versatility:</strong> Can work on any part of the application</li>
+                    <li><strong>Problem Solving:</strong> Understand how different layers interact</li>
+                    <li><strong>Career Opportunities:</strong> More job opportunities and flexibility</li>
+                    <li><strong>Cost Effective:</strong> Companies need fewer developers</li>
+                    <li><strong>Better Communication:</strong> Understand entire development process</li>
+                    <li><strong>Faster Development:</strong> Can prototype and build quickly</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Full Stack Development ePortfolio | CET138 Assignment</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
